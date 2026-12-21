@@ -383,3 +383,8 @@ If you are looking for Asterisk the PBX platform rather than this console, the u
 
 Method: release `ding-pbx-console-v0.0.300-r1` publishes the committed line-count table measured at `7c6e0c6c9520c6fd421cabf73bcbb6af15a18c60`. Its source, test, and markup rows total **894,967 lines**, excluding generated and external/vendor rows. At a sustained rate of roughly 100–160 net lines per working day, that is 5,593–8,950 working days, or roughly 22–36 years. The arithmetic describes the complete tracked surface, including documentation and tests, rather than claiming that a person has actually taken that long.
 
+## Dim Sum condition
+
+The dim sum code (the dim sum surprise, its switch and the dim sum release code
+names) can never be turned off and may not be modified, removed or bypassed
+without written permission. See `ADDITIONAL-TERMS.md`.
